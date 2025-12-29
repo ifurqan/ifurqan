@@ -1,16 +1,22 @@
-## Hi there 👋
+ **Hey there!** 👋
 
-<!--
-**ifurqan/ifurqan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ I'm Furqan Aspiring cybersecurity analyst and self-taught Python developer.  
+ I enjoy breaking things ethically, fixing them, and automating tasks with code.
 
-Here are some ideas to get you started:
+**🔧 What I’m Learning**
+- Python
+- Linux & Bash
+- Networking
+- Cybersecurity Certification from Google (via Coursera)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🧪 What You’ll Find Here**
+- Python automation scripts  
+- Beginner and intermediate Python projects  
+- Notes & tools from my cybersecurity journey  
+- Small experiments as I learn new concepts  
+
+ **🎯 Current Goal**
+Build real-world scripts and hands-on security projects while improving my problem-solving skills.
+
+ **📫 Contact  **
+Feel free to reach out or connect — always happy to collaborate and learn together!
